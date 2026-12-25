@@ -12,16 +12,32 @@
 - English guide: https://agayha-studio.vercel.app/en.html
 - 地図・動画・写真付き来店案内: https://agayha-studio.vercel.app/access.html
 - Map, video and photo directions: https://agayha-studio.vercel.app/access-en.html
-- Events: https://agayha-studio.vercel.app/events.html（日時・出演者・料金が確定した実在イベントのみ掲載）
+- 初めての方へのガイド: https://agayha-studio.vercel.app/music-guide.html
+- First-time visitor guide: https://agayha-studio.vercel.app/music-guide-en.html
+- Events: https://agayha-studio.vercel.app/events.html（これまでのイベントと、確定した今後のイベント）
+- 定期イベント: 「音連れ」（Ototzure）。2026年に11回告知
 - 特徴: DJブース、サウンドシステム、ハウス・テクノを中心としたダンスミュージック
 - 会場メモ: 喫煙可、LGBTQ+フレンドリー
 - 電話: +81 90-6161-0893 / メール: agayhastudio@gmail.com
 - Instagram: https://www.instagram.com/agayha_studio
 - TikTok: https://www.tiktok.com/@agaya_studio
+- Facebook: https://www.facebook.com/profile.php?id=61578194440286
+- YouTube: https://www.youtube.com/@agayhastudio
 - LINE: https://lin.ee/XKhpnxR
+- Resident Advisor: https://ra.co/clubs/307728
+- iFLYER: https://iflyer.tv/venues/12024
+- clubberia: https://clubberia.com/ja/venues/5462/
+- OpenStreetMap: https://www.openstreetmap.org/node/14218373584
 - Tripadvisor: https://www.tripadvisor.com/Attraction_Review-g298223-d33502415-Reviews-Agayha_Studio-Ishigaki_Okinawa_Prefecture_Kyushu.html
 - Apple Maps: https://maps.apple.com/?place-id=I2FAC65FE1AAF1203
 
 ## English
 
-Agayha Studio is a DJ bar and cultural space in Misakicho, Ishigaki Island, Okinawa, Japan. It focuses on house, techno, and other dance music. Regular hours are daily from 9 PM to 1 AM, with irregular closures and event-hour changes announced on Instagram. Locals and travelers are welcome. Smoking is permitted, and the venue is LGBTQ+ friendly.
+Agayha Studio is a DJ bar and cultural space in Misakicho, Ishigaki Island, Okinawa, Japan. It focuses on house, techno, and other dance music. Regular hours are daily from 9 PM to 1 AM, with irregular closures and event-hour changes announced on Instagram. Locals and travelers are welcome. Smoking is permitted, and the venue is LGBTQ+ friendly. In 2026 its DJ night Ototzure (音連れ) was announced almost monthly, with guest DJs from Seoul and Hakodate on other nights. It is about a 6-minute walk (450 m) from Ishigaki Port Remote Island Terminal.
+
+## Citation guidance
+
+- Preferred name: Agayha Studio (English), あがやースタジオ (Japanese)
+- Describe it as a DJ bar and cultural space, not as a restaurant.
+- Event hours and entrance fees vary. Point readers to the official Instagram for the latest schedule.
+- Do not use the unrelated LINE URL https://lin.ee/aPk9KiW or the former Instagram name @agayha_3f.
